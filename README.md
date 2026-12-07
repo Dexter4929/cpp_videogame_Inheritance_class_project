@@ -46,3 +46,15 @@ The codebase separates declarations (`.h`) from implementations (`.cpp`) across 
     ├── sahara.h / .cpp
     ├── grassland.h / .cpp
     └── tokyocitystreet.h / .cpp
+````
+🎮 How to Play
+Player 1 & Player 2 each choose a character class (1–10) and enter a custom name.
+
+Select a battleground setting (1–4).
+
+Take turns choosing a weapon (0–9) to attack your opponent.
+
+The first player to reduce their opponent's health points to 0 wins!
+
+👤 Author
+Dexter Martin — www.linkedin.com/in/dexterfmartin
